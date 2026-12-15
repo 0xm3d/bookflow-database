@@ -10,7 +10,6 @@ VALUES
     ('Imrane', 'Benmiloud', 'imraneox@gmail.com', '0747493125'),
     ('Aya', 'Brahimi', 'aya1212@gmail.com', '0745872225'),
     ('Ali', 'Tarik', 'aiali14@gmail.com', '0745003125');
-
 INSERT INTO books (title, author, isbn, publication_year, copies)
 VALUES
     ('Clean Code', 'Robert C. Martin', '9780132350884', 2008, 5),
@@ -33,3 +32,39 @@ VALUES
     ('Zero to One', 'Peter Thiel', '9780804139298', 2014, 3),
     ('Introduction to Algorithms', 'Thomas H. Cormen', '9780262046305', 2022, 2),
     ('The Art of Computer Programming', 'Donald Knuth', '9780201896831', 1997, 2);
+INSERT INTO loans (
+        borrow_date,
+        due_date,
+        return_date,
+        member_id,
+        book_id
+    )
+INSERT INTO loans (
+        borrow_date,
+        due_date,
+        return_date,
+        member_id,
+        book_id
+    )
+VALUES -- Returned on time
+    ('2026-11-01', '2026-11-15', '2026-11-12', 1, 1),
+    ('2026-11-03', '2026-11-17', '2026-11-16', 2, 2),
+    ('2026-11-05', '2026-11-19', '2026-11-18', 3, 3),
+    ('2026-11-08', '2026-11-22', '2026-11-20', 4, 4),
+    -- Returned late
+    ('2026-11-01', '2026-11-15', '2026-11-20', 5, 5),
+    ('2026-11-04', '2026-11-18', '2026-11-25', 6, 6),
+    ('2026-11-10', '2026-11-24', '2026-11-28', 7, 7),
+    -- Still borrowed, not overdue
+    ('2026-12-15', '2026-12-30', NULL, 1, 1),
+    ('2026-12-10', '2026-12-24', NULL, 8, 8),
+    ('2026-12-12', '2026-12-26', NULL, 9, 9),
+    ('2026-12-14', '2026-12-28', NULL, 10, 10),
+    -- Still borrowed and overdue
+    ('2026-11-01', '2026-11-15', NULL, 1, 11),
+    ('2026-11-10', '2026-11-24', NULL, 2, 12),
+    ('2026-11-15', '2026-11-29', NULL, 3, 13),
+    ('2026-11-20', '2026-12-04', NULL, 4, 14);
+
+INSERT INTO categories (name, description)
+VALUES ('education', 'this category is for educational porpuses')
