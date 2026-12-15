@@ -65,42 +65,67 @@
 --     ('2026-11-10', '2026-11-24', NULL, 2, 12),
 --     ('2026-11-15', '2026-11-29', NULL, 3, 13),
 --     ('2026-11-20', '2026-12-04', NULL, 4, 14);
-INSERT INTO categories (name, description)
-VALUES (
-        'Programming',
-        'Books about programming practices and software development'
-    ),
-    (
-        'Computer Science',
-        'Books about algorithms and computer science concepts'
-    ),
-    (
-        'Personal Development',
-        'Books about personal growth, habits and productivity'
-    ),
-    (
-        'Business',
-        'Books about business, entrepreneurship and management'
-    ),
-    (
-        'Finance',
-        'Books about money, investing and financial knowledge'
-    ),
-    (
-        'Fiction',
-        'Books containing fictional stories and novels'
-    ),
-    (
-        'Fantasy',
-        'Fictional books involving imaginary worlds and magical elements'
-    ),
-    (
-        'Classic Literature',
-        'Important literary works from different periods'
-    ),
-    (
-        'Education',
-        'Books about learning, teaching and educational subjects'
-    );
-
-    
+-- INSERT INTO categories (name, description)
+-- VALUES (
+--         'Programming',
+--         'Books about programming practices and software development'
+--     ),
+--     (
+--         'Computer Science',
+--         'Books about algorithms and computer science concepts'
+--     ),
+--     (
+--         'Personal Development',
+--         'Books about personal growth, habits and productivity'
+--     ),
+--     (
+--         'Business',
+--         'Books about business, entrepreneurship and management'
+--     ),
+--     (
+--         'Finance',
+--         'Books about money, investing and financial knowledge'
+--     ),
+--     (
+--         'Fiction',
+--         'Books containing fictional stories and novels'
+--     ),
+--     (
+--         'Fantasy',
+--         'Fictional books involving imaginary worlds and magical elements'
+--     ),
+--     (
+--         'Classic Literature',
+--         'Important literary works from different periods'
+--     ),
+--     (
+--         'Education',
+--         'Books about learning, teaching and educational subjects'
+--     );
+INSERT INTO book_categories (book_id, category_id)
+VALUES (1, 1),
+    (2, 1),
+    (3, 3),
+    (4, 5),
+    (4, 9),
+    (5, 6),
+    (6, 6),
+    (6, 8),
+    (7, 6),
+    (7, 8),
+    (8, 6),
+    (8, 8),
+    (9, 6),
+    (9, 8),
+    (10, 7),
+    (11, 7),
+    (12, 7),
+    (13, 5),
+    (13, 3),
+    (14, 5),
+    (15, 3),
+    (16, 4),
+    (17, 4),
+    (18, 4),
+    (19, 2),
+    (20, 2);
